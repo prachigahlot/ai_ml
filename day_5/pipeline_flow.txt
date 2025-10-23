@@ -1,0 +1,9 @@
+Text Input
+    ↓
+Tokenizer
+    ↓ (Converts to: input_ids, attention_mask)
+Model
+    ↓ (Produces: logits, hidden_states)
+Post-processor
+    ↓ (Applies: softmax, argmax, label mapping)
+Human-Readable Output
