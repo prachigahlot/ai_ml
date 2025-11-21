@@ -1,0 +1,56 @@
+🔧 Setting up Sentiment Analysis Model...
+TensorFlow version: 2.x.x
+
+📊 Training Data: 8 samples
+  1. 'I love AI research' → 😊 Positive
+  2. 'I hate bugs' → 😔 Negative
+  ...
+
+🔤 Step 1: Tokenizing words...
+Vocabulary size: 15 words
+Word to number mapping:
+  'i' → 1
+  'love' → 2
+  ...
+
+📏 Step 2: Padding sequences...
+[1, 2, 3, 4] → [1 2 3 4 0 0 0 0 0 0]
+...
+
+🧠 Step 3: Building Neural Network...
+✅ Model architecture built!
+
+⚙️ Step 4: Compiling model...
+
+📋 Model Summary:
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ embedding (Embedding)       (None, 10, 16)            16000     
+                                                                 
+ lstm (LSTM)                 (None, 32)                6272      
+                                                                 
+ dense (Dense)               (None, 1)                 33        
+                                                                 
+=================================================================
+Total params: 22,305
+Trainable params: 22,305
+Non-trainable params: 0
+_________________________________________________________________
+
+🎯 Step 5: Training model...
+Epoch 1/10
+1/1 [==============================] - 2s 2s/step - loss: 0.6932 - accuracy: 0.5000
+...
+Epoch 10/10
+1/1 [==============================] - 0s 10ms/step - loss: 0.3821 - accuracy: 1.0000
+✅ Training completed!
+
+🧪 Step 6: Testing with new sentences...
+Testing predictions:
+--------------------------------------------------
+📝 'I love this so much'
+   Score: 0.8921 → 😊 POSITIVE
+   Confidence: 89.21%
+...

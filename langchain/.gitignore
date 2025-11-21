@@ -1,0 +1,13 @@
+# Virtual environment
+langchain_env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API keys (safety)
+keys.txt
+secrets.txt
